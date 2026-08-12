@@ -46,3 +46,4 @@ More on [hazimdev.com](https://hazimdev.com), including client work across e-com
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=HazimKhairi&show_icons=true&theme=default&hide_border=true&rank_icon=github)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HazimKhairi&layout=compact&hide_border=true&langs_count=8)
+
